@@ -1,4 +1,4 @@
-# student-data-project 
+# student_analysis.ipynb
 # Student Data Analysis Project
 
 ## 📌 Overview
